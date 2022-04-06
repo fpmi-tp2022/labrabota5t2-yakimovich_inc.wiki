@@ -14,6 +14,6 @@ _определенных исполнителей, поступающие от 
 # Other sections
 * ## [Функциональные требования](https://github.com/fpmi-tp2022/labrabota5t2-yakimovich_inc/wiki/Functional-requirements)
 * ## [Диаграмма файлов приложения]()
-* ## [Дополнительная спецификация]()
+* ## [Дополнительная спецификация](https://github.com/fpmi-tp2022/labrabota5t2-yakimovich_inc/wiki/Additional-specification)
 * ## [Схема базы данных]()
 * ## [Презентация проекта](https://github.com/fpmi-tp2022/labrabota5t2-yakimovich_inc/wiki/Project-presentation)
