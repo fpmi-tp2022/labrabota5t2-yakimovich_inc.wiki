@@ -33,9 +33,6 @@
 # Use Case диаграмма
 <img width="1096" alt="Screen Shot 2022-04-06 at 03 38 32" src="https://user-images.githubusercontent.com/75728340/161873103-42ddb248-38ef-4ec8-b243-3252dbd856fd.png">
 
-# Диаграмма файлов приложения
-<img width="1048" alt="Screen Shot 2022-04-06 at 11 30 19" src="https://user-images.githubusercontent.com/75728340/161931426-c4d92036-3761-402c-ad96-0723962e72a0.png">
-
 # Текстовые сценарии
 
 
